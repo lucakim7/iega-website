@@ -590,7 +590,7 @@ section[id]{scroll-margin-top:136px}
 .post-body figcaption{position:static;margin-top:0;background:none;backdrop-filter:none;
   border:0;padding:0;border-radius:0;font-size:17px;font-weight:400;color:#333;
   line-height:1.95;text-align:left;letter-spacing:normal}
-.post-src{margin-top:26px;font-size:17px;color:#333;line-height:1.95;word-break:break-all}
+.post-src{margin-top:26px;font-size:17px;color:#333;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere}
 .post-src a{color:#1C4F7F}
 .post-nav{max-width:820px;margin:50px auto 0;padding:0 20px}
 .post-nav a{display:flex;gap:14px;padding:18px 6px;border-top:1px solid #E6E8EB;
@@ -699,3 +699,9 @@ section[id]{scroll-margin-top:136px}
 .pgrid .pc img[src*="hy-shield"]{max-height:none;width:auto;max-width:none;height:84px;margin:0}
 .pgrid .pc img[src*="blcu2"]{max-height:82px}
 .pgrid .pc img[src*="p9n"]{max-height:82px}
+
+/* 줄바꿈 — 단어(어절) 중간에서 끊기지 않게 */
+html{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+h1,h2,h3,h4,blockquote,.lede,.kick{text-wrap:balance}
+p,li,figcaption{text-wrap:pretty}
+a,button,time,.tag,.ntag,.nav a{overflow-wrap:normal}
