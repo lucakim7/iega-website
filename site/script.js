@@ -51,6 +51,8 @@
   });
   menu.addEventListener('click',function(e){
     var a=e.target.closest('a'); if(!a) return;
+    var hr=a.getAttribute('href');
+    if(hr&&hr.charAt(0)!=='#'){ return; }
     e.preventDefault();
     menu.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current')});
     a.setAttribute('aria-current','true');
@@ -67,9 +69,9 @@
 
 document.querySelectorAll('[data-copy]').forEach(function(b){
   b.addEventListener('click',function(){
-    var t=b.getAttribute('data-copy'),o=b.textContent;
+    var t=b.getAttribute('data-copy'),o=b.textContent,ok=b.getAttribute('data-done')||'복사되었습니다';
     var done=function(m){b.textContent=m;setTimeout(function(){b.textContent=o},2000)};
-    try{navigator.clipboard.writeText(t).then(function(){done('복사되었습니다')})
+    try{navigator.clipboard.writeText(t).then(function(){done(ok)})
       .catch(function(){done('1005-004-624265')})}catch(e){done('1005-004-624265')}
   });
 });
