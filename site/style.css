@@ -700,6 +700,11 @@ section[id]{scroll-margin-top:136px}
 .pgrid .pc img[src*="blcu2"]{max-height:82px}
 .pgrid .pc img[src*="p9n"]{max-height:82px}
 
+/* 언론보도 원문 링크 */
+.source-link{margin:24px 0 8px;padding:14px 18px;background:#f4f7fc;border-left:4px solid var(--navy,#0D2240);border-radius:0 8px 8px 0}
+.source-link a{color:var(--navy,#0D2240);font-weight:600;text-decoration:none;font-size:.95rem}
+.source-link a:hover{text-decoration:underline}
+
 /* 줄바꿈 — 단어(어절) 중간에서 끊기지 않게 */
 html{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
 h1,h2,h3,h4,blockquote,.lede,.kick{text-wrap:balance}
