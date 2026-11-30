@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.11.22</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a61_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a61_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a61_2.webp" alt="사진3" loading="lazy">
+</div>
+
     <p>국제교육후견인협회는 지난 2024년 11월 14일부터 16일까지 한국 고등학교에 유학중인 중국인 유학생들과 한국 학생들을 대상으로 부산에서 문화 교류 체험학습을 진행했다.</p>
     <p>이번 행사는 학생들 간의 우정을 다지고, 한국 문화를 생생하게 경험할 기회를 제공하기 위해 기획되었으며, 풍성한 일정과 특별한 체험으로 참여자들의 큰 호응을 얻었다.</p>
     <p>체험학습 동안 학생들은 부산의 대표 관광 명소와 글로벌 문화 콘텐츠를 아우르는 다채로운 활동에 참여했다.</p>

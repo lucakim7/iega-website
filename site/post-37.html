@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,10 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.08.12</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a37_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a37_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a37_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a37_1.webp" alt="사진2" loading="lazy">
+</div>
 
-    <p>상기 자료는 법무부의 ‘출입국자및체류외국인통계’ 중 일반적으로 유학생에 해당하는 D-2, D-4 체류자격에 해당하는 통계자료를 발췌하여 가공한 자료이며, 이 자료를 통해 2020년부터 2023년까지의 외국인 유학생의 수치적 증감을 간접적으로 확인할 수 있다.</p>
+<p>상기 자료는 법무부의 ‘출입국자및체류외국인통계’ 중 일반적으로 유학생에 해당하는 D-2, D-4 체류자격에 해당하는 통계자료를 발췌하여 가공한 자료이며, 이 자료를 통해 2020년부터 2023년까지의 외국인 유학생의 수치적 증감을 간접적으로 확인할 수 있다.</p>
     <p>2020~2021년을 지나 2022년부터 다시 증가하는 추세가 확인되며, 2023년 기준 약 22만명의 외국인 유학생 유치 현황을 통해 교육부에서 발표했던 ‘Study Korea 300K Project’의 목표에 근접해가고 있는 모습을 확인할 수 있다.</p>
     <p>상기 통계의 조사 범위는 일반적으로 고등교육과정 외국인 유학생을 대상으로 하고 있으며, 최근 본격적으로 확대중인 중등교육과정 외국인 유학생은 통계 범위에서 제외되어 있어, 이에 대한 본격적인 연구도 필요할 것으로 예상된다.</p>
     

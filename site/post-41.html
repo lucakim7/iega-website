@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,12 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.08.14</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a41_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a41_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a41_2.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a41_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a41_1.webp" alt="사진2" loading="lazy">
+</div>
 
-    
-    <p class="post-src">출처: <a href="https://www.job-post.co.kr/news/articleView.html?idxno=111806" target="_blank" rel="noopener">https://www.job-post.co.kr/news/articleView.html?idxno=111806</a></p>
+<p class="post-src">출처: <a href="https://www.job-post.co.kr/news/articleView.html?idxno=111806" target="_blank" rel="noopener">https://www.job-post.co.kr/news/articleView.html?idxno=111806</a></p>
   </div>
   <nav class="post-nav"><a href="post-58.html"><span class="lab">다음 글</span><span>국제교육후견인협회, '제2회 중등교육과정 국제화와 교육경쟁력 강화를 위한 학술연구포럼' 성료</span></a><a href="post-36.html"><span class="lab">이전 글</span><span>(사)국제교육후견인협회 이지희 이사장 한국해양재단 자문위원 위촉_24.8</span></a></nav>
   <div class="post-back"><a href="press.html">목록으로</a></div>

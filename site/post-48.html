@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,14 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.08.19</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a48_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a48_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a48_2.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a48_3.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a48_4.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a48_5.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a48_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a48_1.webp" alt="사진2" loading="lazy">
+</div>
 
-    <p>현재 국내 인구의 수도권 과밀화 현상과 지역 불균형 현상이 외국인 유학생들에게도 거의 유사한 흐름으로 나타나는 경향을 보이고 있다. 국내 인구 기준 일반적으로 수도권으로 분류되는 지역(서울, 인천, 경기)이 전체 인구 대비 약 51%를 차지하고 있으며(2023년 기준), 외국인 유학생 또한 수도권에 약 53%가 집중되고 있는 현상을 보이고 있다. 이러한 양상은 일시적인 현상이 아닐 뿐 아니라, 비율상으로 소폭이지만 오히려 증가하고 있는 추세를 보이고 있다. 수도권 과밀화와 지방 소멸 현상에 대한 주요 대안으로 유학생 유치 사업이 주목을 받고 있는 가운데, 국가 차원의 장기적인 균형 발전을 위해서 이러한 현상을 해소하기 위한 심층적인 원인 파악과 대안 등에 대한 적극적인 연구가 필요할 것으로 전망된다.</p>
+<p>현재 국내 인구의 수도권 과밀화 현상과 지역 불균형 현상이 외국인 유학생들에게도 거의 유사한 흐름으로 나타나는 경향을 보이고 있다. 국내 인구 기준 일반적으로 수도권으로 분류되는 지역(서울, 인천, 경기)이 전체 인구 대비 약 51%를 차지하고 있으며(2023년 기준), 외국인 유학생 또한 수도권에 약 53%가 집중되고 있는 현상을 보이고 있다. 이러한 양상은 일시적인 현상이 아닐 뿐 아니라, 비율상으로 소폭이지만 오히려 증가하고 있는 추세를 보이고 있다. 수도권 과밀화와 지방 소멸 현상에 대한 주요 대안으로 유학생 유치 사업이 주목을 받고 있는 가운데, 국가 차원의 장기적인 균형 발전을 위해서 이러한 현상을 해소하기 위한 심층적인 원인 파악과 대안 등에 대한 적극적인 연구가 필요할 것으로 전망된다.</p>
     
   </div>
   <nav class="post-nav"><a href="post-80.html"><span class="lab">다음 글</span><span>2023학년도 서울 상위권 11개 대학 외국인 유학생 현황</span></a><a href="post-37.html"><span class="lab">이전 글</span><span>국내 외국인 유학생 현황(1)</span></a></nav>

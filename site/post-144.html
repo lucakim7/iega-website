@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,9 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2026.11.03</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a144_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery single">
+  <img src="img/posts/a144_0.webp" alt="사진" loading="lazy">
+</div>
 
-    <p>국제교육후견인협회는 대학별로 외국인특별전형의 지원 기준과 제출서류가 달라 어려움을 겪는 미성년 외국인 학생들을 위해 회원대학과 함께 원서접수 지원 프로그램을 운영하고 있다. 학생들이 대학 입학 담당자와 직접 상담하며 지원 요건과 서류 보완사항을 확인하고, 보다 정확하게 원서접수를 준비할 수 있도록 실질적인 도움을 제공하고 있다.</p>
+<p>국제교육후견인협회는 대학별로 외국인특별전형의 지원 기준과 제출서류가 달라 어려움을 겪는 미성년 외국인 학생들을 위해 회원대학과 함께 원서접수 지원 프로그램을 운영하고 있다. 학생들이 대학 입학 담당자와 직접 상담하며 지원 요건과 서류 보완사항을 확인하고, 보다 정확하게 원서접수를 준비할 수 있도록 실질적인 도움을 제공하고 있다.</p>
     <p>지난 10월 24일(토)에는 회원대학인 한국외국어대학교 최강 선생님이 주말에도 협회를 방문해 지원 학생들을 대상으로 개별 상담과 원서·서류 점검을 진행했다. 학생별 희망 전공과 지원 내용을 확인하고, 입학원서의 수정사항과 제출서류의 누락·보완사항을 함께 점검했으며, 전공과 장학제도 등 진학 준비 과정에서 궁금한 사항에 대해서도 안내했다.</p>
     <p>국제교육후견인협회는 앞으로도 회원대학과의 협력을 통해 미성년 외국인 학생들이 대학별 전형을 정확하게 이해하고, 자신의 진학 계획에 맞춰 안정적으로 지원을 준비할 수 있도록 지원을 이어갈 예정이다.</p>
     

@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.07.10</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a113_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>2025년7월7월 YTN라디오 슬기로운 라디오생활(진행: 박귀빈 아나운서)에 서울시청 외국인정책 담당관이 출연하여 서울시 외국인정책에 대한 인터뷰를 진행했다.</p>
     <p>- 서울시는 저출생과 인구 감소 문제를 해결하고 글로벌 경쟁력을 강화하기 위해 유학생 유치부터 정착·취업까지 지원하는 다양한 해외 인재 유치 정책을 운영</p>
     <p>- 서울살이를 꿈꾸는 외국인을 위해 '유학박람회', 이공계 장학제도 '테크스칼라십', 취업 비자 확대를 위한 '서울 광역형 비자 시범사업', 정착 지원 프로그램 '30일간의 서울일주', 기업-인재 연결 플랫폼 '서울탤런트허브' 등 단계별 맞춤형 사업이 마련</p>

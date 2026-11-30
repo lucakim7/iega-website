@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.05.12</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a86_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>유학생들의 진지한 열기 속 시험 준비 지원</p>
     <p>국제교육후견인협회는 지난 10일, 제100회 한국어능력시험(TOPIK)을 앞두고 외국인 유학생들을 대상으로 자체 모의고사를 실시했다. 이번 모의고사는 실제 시험과 유사한 형식으로 진행되어, 유학생들이 실전 감각을 익히고 시험에 대한 자신감을 높일 수 있도록 구성되었다.</p>
     <p>모의고사에는 다수의 유학생들이 참여했으며, 협회는 시험 직전까지 학습 지원은 물론, 학생들의 긴장을 덜어주기 위한 정서적 케어에도 힘썼다.</p>

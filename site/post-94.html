@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.05.26</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a94_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>[기획] 지방대학, '외국인 유학생 유치' 현주소와 과제</p>
     <p>학령인구 감소로 외국인 유학생 유치가 대학 생존 전략이 되었지만, 무분별한 유치와 브로커 의존으로 중도탈락·불법체류 등 부작용이 심화되고 있다. 전문가들은 질적 관리 강화, 공신력 있는 유학원 중심의 선발, 정착 지원 확대, 유연한 비자 제도 등 통합 관리체계의 구축이 시급하다고 지적한다.</p>
     <p>출처 : 프레시안(https://www.pressian.com/pages/articles/2025051914294107268)</p>

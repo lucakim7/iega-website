@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.07.10</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a112_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a112_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>모집난 심해지자 적극 유치</p>
     <p>2025년7월8일 조선일보 기사에 따르면 전남지역 직업계고 외국인 유학생 입학인원이 지속적으로 증가함을 보도했다.</p>
     <p>- 전남 구림공고 등 직업계 고등학교들이 학생 수 부족 문제를 해결하기 위해 베트남, 몽골 등 외국인 유학생을 유치 중</p>

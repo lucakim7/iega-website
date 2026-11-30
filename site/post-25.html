@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,13 +67,14 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.06.27</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a25_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a25_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a25_2.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a25_3.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a25_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a25_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a25_2.webp" alt="사진3" loading="lazy">
+  <img src="img/posts/a25_3.webp" alt="사진4" loading="lazy">
+</div>
 
-    
-    <p class="post-src">출처: <a href="http://collabonews.com/news/view.html?section=272&category=282&no=3185" target="_blank" rel="noopener">http://collabonews.com/news/view.html?section=272&category=282&no=3185</a></p>
+<p class="post-src">출처: <a href="http://collabonews.com/news/view.html?section=272&category=282&no=3185" target="_blank" rel="noopener">http://collabonews.com/news/view.html?section=272&category=282&no=3185</a></p>
   </div>
   <nav class="post-nav"><a href="post-31.html"><span class="lab">다음 글</span><span>국제교육후견인협회, 중국 및 몽골 명문 고등학교와 MOU 체결_24.7</span></a><a href="post-24.html"><span class="lab">이전 글</span><span>‘한·중 기초 교육 세미나’포럼…중국 장가항 외국어학교에서 개최_24.4</span></a></nav>
   <div class="post-back"><a href="press.html">목록으로</a></div>

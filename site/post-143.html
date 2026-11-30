@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2026.10.26</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a143_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>국제교육후견인협회는 미성년 외국인 학생들의 전공 선택과 대학 지원을 돕기 위해 회원대학과 함께 원서접수 지원 프로그램을 운영했다. 대학별로 외국인특별전형의 일정과 지원 요건, 제출서류가 달라 준비에 어려움을 겪는 학생들을 위해 회원대학 입학 담당자가 개별 지원 상황을 점검하고 접수까지 지원하기 위해 해당 프로그램을 마련하였다.</p>
     <p>지난 10월 17일(토)에는 국민대학교 최봉 입학 담당자가 주말에도 협회를 방문해 학생들의 진학 계획과 준비 과정의 고충을 듣고 개별 상담을 진행했다. 희망 전공의 교육 내용과 진로 전망, 장학제도를 설명하는 한편, 학생들이 작성한 원서와 구비서류를 함께 검토해 기재 오류와 누락사항에 대한 보완을 안내했다. 학생들은 상담을 통해 전공에 대한 이해를 높이고, 점검 내용을 반영해 원서접수를 마무리했다.</p>
     <p>국제교육후견인협회는 입시 현장의 어려움을 회원대학과 공유하고, 대학 담당자의 직접적인 참여를 통해 해결을 돕고 있다. 앞으로도 미성년 외국인 학생들이 대학별 전형을 정확하게 파악하여 자신의 진학 계획에 맞춰 지원을 준비할 수 있도록 대학과의 협력을 이어갈 예정이다.</p>

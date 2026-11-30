@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.05.14</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a87_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a87_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>4년제 대학 외국인 유학생 수 총 12만8107명<br>유학생 수 2·3·4위 베트남, 우즈베키스탄, 몽골 순</p>
     <p>국내 외국인 유학생의 56%가 수도권 대학에 재학 중이며, 서울 소재 대학이 전체의 40.9%를 차지하는 등 집중 현상이 두드러지고 있다. 유학생 대부분은 중국, 베트남, 우즈베키스탄, 몽골 출신으로, 유학생 수 상위 20개 대학은 모두 사립대학이다.</p>
     <p>정부는 외국인 유학생 관리를 위해 교육국제화역량 인증제와 실태조사를 실시하며, 우수 대학에는 비자 혜택을, 관리 미흡 대학에는 비자 발급 제한 등의 제재를 가하고 있다. 2024년에는 인증대학 158개교 외에 21개 대학이 비자정밀 심사대학으로 지정돼 비자 발급이 제한된다.</p>

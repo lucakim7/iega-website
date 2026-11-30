@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,11 +67,13 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.07.25</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a30_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a30_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a30_2.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a30_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a30_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a30_2.webp" alt="사진3" loading="lazy">
+</div>
 
-    <p>2024년 7월 25일 (사)국제교육후견인협회와 한국중문교육연구회는 국제교류에 대한 우호협정을 체결하고 상호 업무 협업에 관한 내용을 논의하였습니다.</p>
+<p>2024년 7월 25일 (사)국제교육후견인협회와 한국중문교육연구회는 국제교류에 대한 우호협정을 체결하고 상호 업무 협업에 관한 내용을 논의하였습니다.</p>
     
   </div>
   <nav class="post-nav"><a href="post-43.html"><span class="lab">다음 글</span><span>(사)국제교육후견인협회 박상수 자문 변호사 위촉</span></a><a href="post-27.html"><span class="lab">이전 글</span><span>중국 고등학교 방문단 한국 문화 체험_24.7.8~13</span></a></nav>

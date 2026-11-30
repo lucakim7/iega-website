@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.10.21</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a58_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a58_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>기사출처 : https://www.ajunews.com/view/20241016210927614</p>
     <p class="post-src">출처: <a href="https://www.ajunews.com/view/20241016210927614" target="_blank" rel="noopener">https://www.ajunews.com/view/20241016210927614</a></p>
   </div>

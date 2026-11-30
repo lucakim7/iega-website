@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.12.27</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a66_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>(사)국제교육후견인협회(이사장 이지희)는 2024년 12월 20일 중국 항저우시에 위치한 항주시중책직업전당학교, 항주시교통직업고등학교, 항주시서후직업고등학교와 상호 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 이번 협약은 한·중 교육 교류를 더욱 확대하고 글로벌 인재 양성을 위한 또 하나의 중요한 발걸음으로 평가받고 있다.</p>
     <p>국제교육후견인협회는 국제 교육 교류와 글로벌 인재 양성을 목표로 설립된 비영리 단체로, 다양한 국제 협력 프로그램과 학술 교류 활동을 통해 교육의 경계를 확장하는 데 주력하고 있다. 협회는 학생들에게 글로벌 역량을 키울 수 있는 기회를 제공하고, 각국 교육 기관과의 협력을 통해 교육 발전에 기여하고 있다. 특히 중국과의 협력에 집중하며, 이미 다수의 중국 고등학교 및 대학교와의 파트너십을 통해 다양한 협력 활동을 진행하고 있다.</p>
     <p>이번 협약을 맺은 항주시중책직업전당학교, 항주시교통직업고등학교, 항주시서후직업고등학교는 항저우 지역 내에서 직업교육을 선도하는 학교들로, 학생들의 실무 능력을 중시하며 글로벌 교육과 유학 기회를 확대하는 데 관심이 높다. 이들 학교는 한국으로의 유학과 대입에 깊은 관심을 보이고 있으며, 이번 MOU를 통해 국제교육후견인협회와 협력하여 보다 구체적인 교육 프로그램과 교류 방안을 모색할 계획이다.</p>

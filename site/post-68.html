@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.01.22</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a68_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a68_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>‘미성년 외국인 유학생 학부모회 임원진’ 선출</p>
     <p>[이뉴스투데이 김국진 기자] 국제교육후견인협회는 지난 18일 중국 상해에서 미성년 외국인 유학생 학부모를 대상으로 ‘해외 현지 학부모 총회’를 개최했다고 21일 밝혔다. 이번 총회는 미성년 외국인 유학생 학부모들과의 소통을 위한 첫 걸음이었으며, 학교와 외국인 유학생 학부모 사이의 협력을 촉진하는 계기가 됐다.</p>
     <p>이날 총회에서는 올해부터 시행될 고교학점제와 한국 고교 생활 및 외국인학생 대상 국내 대학 입시에 대한 안내가 이뤄졌으며, 한국어 우수 학생들에게 장학 증서를 전달하는 시간도 마련됐다. 또한 코로나 이전부터 미성년 유학생 유치와 관리를 선도하고 있는 명덕외국어고등학교장과 인천외국어고등학교 법인 사무국장이 축사를 전하고, 참석한 학부모들은 투표를 통해 ‘미성년 외국인 유학생 학부모회 임원진’을 선출했다. 더불어 외국인 학부모들은 질의응답 시간을 통해 궁금증을 해소하고, ‘협회와 학부모 간의 미성년 유학생 교육지원 공동체’라는 합의점을 도출하는 시간을 가졌다. 국제교육후견인협회 측은 “미성년 학생들이 한국에서 안전하게 교육받고 글로벌 인재로서 성공적인 유학 생활을 할 수 있도록 국제교육후견인과 학교, 학부모, 유관 기관이 소통하고 협력해야 한다”고 설명했다. 선출된 학부모회 임원들은 유학생들의 학업, 진로 및 안정적인 한국 생활을 위한 적극적인 지원과 참여 의사를 밝혔으며, 협회는 유학생들에게 물심양면으로 지원할 것임을 약속했다.</p>

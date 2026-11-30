@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.09.04</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a52_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a52_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a52_2.webp" alt="사진3" loading="lazy">
+</div>
+
     <p>为进一步深化中韩两国在教育领域的合作与交流，韩国国际教育监护人协会理事长与协会会长于今日启程前往中国，将拜访北京理工大学（双一流、985、211）、对外经济贸易大学（双一流、985、211）、南京大学（双一流、985、211）等多所知名大学，以推动两国高校之间的国际交流与合作。</p>
     <p>此次访问旨在与中国各大高校推动中韩国际学术合作、拓展学生交流项目、优化升学路径选择以及加强学生服务等进行深入探讨，也为促进两国教育资源的共享与互补。</p>
     <p>通过此次访问，韩国国际教育监护人协会希望能够为在韩中国学生和赴华韩国学生创造更多的学习与发展机会，帮助学生在日益全球化的环境中获得更多的选择，同时也为两国学生的未来发展铺设更加广阔的道路。</p>

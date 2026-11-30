@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.06.23</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a102_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a102_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>대학 총장 대상 설문에서 ‘외국인 유학생 유치 및 교육’이 처음으로 ‘신입생 모집 및 충원’을 제치고 주요 관심사 2위에 올랐다. 학령인구 감소와 재정 압박 속에서 외국인 유학생 유치를 대학 생존 전략으로 인식하는 흐름이 뚜렷해지고 있다.</p>
     <p>대학 73%가 디지털 전환에 일정 수준 이상 대응 중이며, 특히 대형·국공립대가 적극적인 것으로 나타났다. AI 수업 개설과 챗봇 도입이 활발하며, 대학들은 디지털 인프라 구축과 맞춤형 교육 시스템 개발을 핵심 과제로 인식하고 있다.</p>
     <p>출처 : 한국대학신문(https://news.unn.net/news/articleView.html?idxno=580186)</p>

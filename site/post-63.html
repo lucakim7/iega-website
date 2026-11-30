@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.12.06</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a63_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a63_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a63_2.webp" alt="사진3" loading="lazy">
+</div>
+
     <p>국제교육후견인협회는 2024년 12월 6일 글로벌 에듀테크 기업 (주)레티튜와 협약을 체결, 유학생 교육 관리와 안전망 구축에 중요한 이정표를 세웠다. 양 기관은 이번 협력을 통해 유학생을 위한 온/오프라인 통합 지원 시스템을 구축하고, 국내 외국인 유학생들의 학업과 정착 지원을 강화할 예정이다.</p>
     <p>국제교육후견인협회는 국내 미성년 외국인 유학생들을 위해 설립된 전문 기관으로, 유학생들의 교육과 생활을 체계적으로 관리하고 있다. 협회는 학교, 학부모, 교육 기관들과 협력해 학생들이 안전하고 성공적인 학업 환경에서 성장할 수 있도록 돕고 있으며, 특히 유학생들의 교육안전망 구축에 앞장서고 있다.</p>
     <p>이번 MOU 체결을 통해 협회는 온라인 교육 후견 지원 시스템을 도입, 학생들의 학업 계획, 생활 관리, 입시 및 취업 진로 지도 등을 맞춤형으로 지원할 수 있게 되었다. 시스템을 통해 축적된 상담 기록은 후견인과 학생 간 소통을 강화하며, 현지 학부모에게는 자녀의 유학생활에 대한 실시간 정보를 제공할 수 있는 기반을 마련했다. 또한, 학생의 성향과 적성에 맞춘 진로 지도는 학업 목표 달성에 실질적인 도움이 될 것으로 기대된다.</p>

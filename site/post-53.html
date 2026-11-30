@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.09.06</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a53_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a53_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a53_2.webp" alt="사진3" loading="lazy">
+</div>
+
     <p>按照韩国教育部要求长期居住韩国的所有留学生必须参加韩国法令义务教育。</p>
     <p>为帮助在韩中国留学生更好地适应韩国生活、韩国社会、了解并遵守当地法律，韩国国际教育监护人协会于2024年8月31日（上周六）进行了一场专门面向中国留学生的韩国法令理解义务教育及犯罪预防教育活动。此次教育旨在加强留学生的法律意识，提升自我保护能力，避免在韩期间因法律认知不足而产生不必要的问题。</p>
     <p>教育内容概述如下：</p>

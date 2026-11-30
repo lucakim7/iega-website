@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.09.27</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a56_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a56_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>2024年韩国高中运动会上，全校700名学生和老师收到了我们准备的水果杯以示助威，并且水果杯受得了很多的欢迎。全校师生们纷纷表示感谢，并希望将他们的谢意传达给中国家长会和所有中国留学生。 感谢所有提供帮助的所有家长，再次致以诚挚谢意。</p>
     
   </div>

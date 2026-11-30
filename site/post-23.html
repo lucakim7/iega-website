@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,10 +67,12 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.06.11</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a23_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a23_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a23_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a23_1.webp" alt="사진2" loading="lazy">
+</div>
 
-    <p>(사)국제교육후견인협회가 지난 6일 마포구에 위치한 김태형 골프아카데미에서 명덕외국어고등학교, 인천외국어고등학교에 재학중인 중국 유학생들을 대상으로 한 원데이 클래스 프로그램을 진행했다.</p>
+<p>(사)국제교육후견인협회가 지난 6일 마포구에 위치한 김태형 골프아카데미에서 명덕외국어고등학교, 인천외국어고등학교에 재학중인 중국 유학생들을 대상으로 한 원데이 클래스 프로그램을 진행했다.</p>
     <p class="post-src">출처: <a href="https://www.job-post.co.kr/news/articleView.html?idxno=101075" target="_blank" rel="noopener">https://www.job-post.co.kr/news/articleView.html?idxno=101075</a></p>
   </div>
   <nav class="post-nav"><a href="post-24.html"><span class="lab">다음 글</span><span>‘한·중 기초 교육 세미나’포럼…중국 장가항 외국어학교에서 개최_24.4</span></a><a href="post-22.html"><span class="lab">이전 글</span><span>국제교육후견인협회 - 제 1회 중등교육과정 국제화와 교육경쟁력 강화를 위한 포럼 개최_23.12</span></a></nav>

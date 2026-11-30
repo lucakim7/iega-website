@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.10.11</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a57_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>국제교육후견인협회의 이지희 이사장님께서 대한민국 중등교육 부문에서 국제화 발전에 기여한 공로를 인정받아 대한민국 국회 교육위원회 국회의원 고민정 의원님과 대한민국 국회 교육위원회 국회의원 정을호 의원님으로부터 표창장을 받으셨습니다.</p>
     <p>이지희 이사장님은 그동안 한국 내 중등교육의 국제화와 외국인 학생 유치 및 지원에 있어 지속적인 노력을 기울여 왔으며, 이번 표창은 그러한 공로를 공식적으로 인정받는 중요한 성과입니다.</p>
     <p>이지희 이사장님의 리더십 아래, 국제교육후견인협회는 앞으로도 미성년 외국인 학생들의 성공적인 학업을 위한 다양한 지원과 활동을 이어갈 것입니다.</p>

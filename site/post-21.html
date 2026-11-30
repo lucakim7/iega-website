@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,16 +67,16 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.06.11</div>
   </div>
   <div class="post-body">
-    <img src="img/posts/a21_0.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a21_1.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a21_2.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a21_3.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a21_4.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
-    <img src="img/posts/a21_5.webp" alt="사진" style="max-width:100%;margin:8px 0;border-radius:6px;display:block;">
+<div class="post-gallery">
+  <img src="img/posts/a21_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a21_1.webp" alt="사진2" loading="lazy">
+  <img src="img/posts/a21_2.webp" alt="사진3" loading="lazy">
+  <img src="img/posts/a21_3.webp" alt="사진4" loading="lazy">
+  <img src="img/posts/a21_4.webp" alt="사진5" loading="lazy">
+  <img src="img/posts/a21_5.webp" alt="사진6" loading="lazy">
+</div>
 
-    
-    
-  </div>
+</div>
   <nav class="post-nav"><a href="post-26.html"><span class="lab">다음 글</span><span>(사)한중글로벌협회와의 협업을 위한 미팅_24.6.26</span></a></nav>
   <div class="post-back"><a href="activities.html">목록으로</a></div>
 </div>

@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,11 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2024.10.21</div>
   </div>
   <div class="post-body">
+<div class="post-gallery">
+  <img src="img/posts/a59_0.webp" alt="사진1" loading="lazy">
+  <img src="img/posts/a59_1.webp" alt="사진2" loading="lazy">
+</div>
+
     <p>2024年10月16日，国际教育监护人协会推荐的优秀学生荣获了韩国国会(相当于中国全国人民代表大会)教育委员会的表彰。这是中国留学生首次获得此类表彰。 此次荣获该表彰的是韩国外语高中三名外国人留学生。向同学们表示祝贺！ 上述两位同学经由国际教育监护人协会推荐，获此殊荣。在论坛现场，中国驻韩大使馆人员亲自向两位同学颁发了奖状。 该奖项既是对以往学生出色表现的一种认可和鼓励，也将为学生的大学入学申请提供极大助力。今后，本协会将继续向韩国国会教育委员会举荐家长支持度高、课堂参与度等方面表现优秀的同学，并在每年举办的论坛上向获奖学生颁发奖状。 恳请各位学生家长对相关工作给予帮助和支持，鼓励学生刻苦学习、积极生活。</p>
     
   </div>

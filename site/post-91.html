@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.05.26</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a91_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>- 경북 내년 유학생 70여명 입학 / 전남 고교 약 100명 유치 예정</p>
     <p>- 폐교 막고·노동력 안정적 공급 / 졸업 후 비자 문제 해결은 숙제</p>
     <p>- “취업·정주돕는 제도 검토해야”</p>

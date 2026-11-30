@@ -14,6 +14,13 @@
 /* 페이지 이동 시 이전 스크롤 위치가 남지 않도록 — 최대한 이른 시점에 실행 */
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 </script>
+
+<style>
+.post-gallery{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;}
+.post-gallery img{border-radius:10px;object-fit:cover;flex:1 1 calc(50% - 5px);max-width:100%;height:auto;}
+.post-gallery.single img{flex:1 1 100%;max-height:480px;object-fit:contain;background:#f8f8f8;}
+@media(max-width:600px){.post-gallery img{flex:1 1 100%;}}
+</style>
 </head>
 <body>
 
@@ -60,6 +67,10 @@ if('scrollRestoration' in history) history.scrollRestoration='manual';
     <div class="post-date">2025.05.26</div>
   </div>
   <div class="post-body">
+<div class="post-gallery single">
+  <img src="img/posts/a95_0.webp" alt="사진" loading="lazy">
+</div>
+
     <p>[기획] 지방대학, '외국인 유학생 유치' 현주소와 과제</p>
     <p>외국인 유학생 유치는 학령인구 감소와 지역 소멸 위기 속에서 한국 대학과 지역사회가 함께 생존하고 성장할 수 있는 핵심 전략으로 부상하고 있다. 단순한 유치에서 벗어나 유학원–대학–지자체의 협력 거버넌스를 기반으로 한 선순환 구조 확립이 지속가능한 모델로 제시되고 있다.</p>
     <p>출처 : 프레시안(https://www.pressian.com/pages/articles/2025051916462047322)</p>
