@@ -665,10 +665,11 @@ section[id]{scroll-margin-top:136px}
   .ncard{flex-direction:row}.ncard figure{width:38%;aspect-ratio:auto;flex:none}
   .ncard>div{padding:14px 16px}.ncard p{-webkit-line-clamp:2}}
 
-/* 협력기관 로고 */
-.mlogos{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.mlogos img{background:#fff;width:100%;height:96px;object-fit:contain;padding:18px 22px;box-sizing:border-box}
-.mlogos.sm img{height:110px}
+/* 협력기관 로고 (카드 스타일) */
+.mlogos{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(5,1fr);gap:10px;background:rgb(235,240,248);border-radius:var(--r);padding:10px}
+.mlogos .mc{background:#fff;border-radius:12px;border:1px solid rgb(220,225,235);height:120px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mlogos .mc img{object-fit:contain;max-width:100%;max-height:100%;padding:14px 18px;box-sizing:border-box}
+.mlogos .mc img.skku{height:63px;width:auto;max-width:none;padding:0}
 .pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
 .pgrid .pc{border:1px solid var(--line);border-radius:10px;background:#fff;height:110px;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center;font-weight:600;color:var(--navy-2);font-size:14.5px;line-height:1.4}
 .pgrid .pc img{max-width:100%;max-height:82px;object-fit:contain}
@@ -677,15 +678,11 @@ section[id]{scroll-margin-top:136px}
 .pfig figcaption{padding:12px 18px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line)}
 .pfig2{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;align-items:start}
 .pfig2 .pfig{margin-top:22px}
-@media(max-width:900px){.mlogos{grid-template-columns:repeat(3,1fr)}.pgrid{grid-template-columns:repeat(3,1fr)}.pfig2{grid-template-columns:1fr}}
-@media(max-width:520px){.mlogos{grid-template-columns:repeat(2,1fr)}.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(3,1fr)}.pfig2{grid-template-columns:1fr}}
+@media(max-width:520px){.pgrid{grid-template-columns:repeat(2,1fr)}}
 
-/* 로고 크기 확대 */
-.mlogos{grid-template-columns:repeat(4,1fr)}
-.mlogos img{height:146px;padding:14px 18px}
-@media(max-width:900px){.mlogos{grid-template-columns:repeat(3,1fr)}.mlogos img{height:120px}}
-@media(max-width:520px){.mlogos{grid-template-columns:repeat(2,1fr)}.mlogos img{height:104px;padding:12px 14px}}
-.mlogos img[src*="mju"]{padding:0}
+@media(max-width:900px){.mlogos{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.mlogos{grid-template-columns:repeat(2,1fr)}}
 
 .pgrid{grid-auto-flow:dense}
 .pgrid .pc.big{grid-row:span 2;height:auto;min-height:232px}
